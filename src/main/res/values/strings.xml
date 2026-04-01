@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">CABANING_APPS</string>
+    <string name="drag_animal">drag_Animal</string>
+    <string name="drop_here">🏠_Drop_Here</string>
+    <string name="long_press_the_dog_and_drag_it">Long_press_the_dog_and_drag_it!</string>
+    <string name="dog">🐶</string>
+
+</resources>
